@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body { 
+            font-family: Arial; 
+            margin: 20px; 
+            background: #f5f5f5;
+        }
+
+        h1 { text-align: center; }
+
+        .grid {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            flex: 1;
+            min-width: 280px;
+        }
+
+        table { 
+            border-collapse: collapse; 
+            width: 100%; 
+        }
+
+        th, td { 
+            padding: 10px; 
+            border: 1px solid #ddd; 
+            text-align: center;
+        }
+
+        th { 
+            background: #222; 
+            color: white; 
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .ml { background-color: #ffcccc; }
+        .bf { background-color: #ffe0b3; }
+        .pattern { background-color: #d6eaff; }
+
+        .badge {
+            font-weight: bold;
+            color: red;
+            font-size: 22px;
+        }
+
+        canvas {
+            max-height: 300px;
+        }
+    </style>
+
+    <!-- 🔄 Auto refresh -->
+    <meta http-equiv="refresh" content="5">
+</head>
+
+<body>
+
+<h1>🚨 Security Monitoring Dashboard 🚨</h1>
+
+<!-- KPI CARDS -->
+<div class="grid">
+
+    <div class="card">
+        <h3>Total Alerts</h3>
+        <span class="badge">{{ alerts|length }}</span>
+    </div>
+
+    <div class="card">
+        <h3>ML Anomalies</h3>
+        <span class="badge">{{ type_counts.get('ML_ANOMALY', 0) }}</span>
+    </div>
+
+    <div class="card">
+        <h3>Brute Force</h3>
+        <span class="badge">{{ type_counts.get('BRUTE_FORCE', 0) }}</span>
+    </div>
+
+    <div class="card">
+        <h3>Multi-Account Attacks</h3>
+        <span class="badge">{{ type_counts.get('MULTI_ACCOUNT_ATTACK', 0) }}</span>
+    </div>
+
+</div>
+
+<!-- ALERT TABLE -->
+<div class="card">
+    <h2>🔍 Alerts</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>User(s)</th>
+                <th>IP</th>
+                <th>Country</th>
+                <th>City</th>
+                <th>ISP</th>
+                <th>Attempts</th>
+                <th>Time</th>
+                <th>Type</th>
+                <th>Attacker</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        {% for alert in alerts %}
+        <tr class="
+            {% if alert.type == 'ML_ANOMALY' %} ml
+            {% elif alert.type == 'BRUTE_FORCE' %} bf
+            {% elif alert.type == 'MULTI_ACCOUNT_ATTACK' %} pattern
+            {% endif %}
+        ">
+            <!-- USERS -->
+            <td>
+                {% if alert.users_targeted %}
+                    {{ alert.users_targeted | join(", ") }}
+                {% else %}
+                    {{ alert.username or "Unknown" }}
+                {% endif %}
+            </td>
+
+            <td>{{ alert.ip or "N/A" }}</td>
+            <td>{{ alert.country or "N/A" }}</td>
+            <td>{{ alert.city or "N/A" }}</td>
+            <td>{{ alert.isp or "N/A" }}</td>
+            <td>{{ alert.attempts or alert.count or "N/A" }}</td>
+            <td>{{ alert.last_attempt }}</td>
+            <td>{{ alert.type or "N/A" }}</td>
+            <td>{{ alert.attacker_type or "unknown" }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<!-- CHARTS -->
+<div class="grid">
+
+    <!-- Attacks per IP -->
+    <div class="card">
+        <h2>📊 Attacks per IP</h2>
+        <canvas id="ipChart"></canvas>
+    </div>
+
+    <!-- Attack Type -->
+    <div class="card">
+        <h2>🧠 Attack Types</h2>
+        <canvas id="typeChart"></canvas>
+    </div>
+
+    <!-- Attacker Profile -->
+    <div class="card">
+        <h2>🎯 Attacker Profiles</h2>
+        <canvas id="attackerChart"></canvas>
+    </div>
+
+</div>
+
+<script>
+// 📊 Attacks per IP
+const ipLabels = {{ ip_counts.keys() | list }};
+const ipValues = {{ ip_counts.values() | list }};
+
+new Chart(document.getElementById("ipChart"), {
+    type: "bar",
+    data: {
+        labels: ipLabels,
+        datasets: [{
+            label: "Attacks per IP",
+            data: ipValues
+        }]
+    }
+});
+
+// 🧠 Attack types
+const typeLabels = {{ type_counts.keys() | list }};
+const typeValues = {{ type_counts.values() | list }};
+
+new Chart(document.getElementById("typeChart"), {
+    type: "pie",
+    data: {
+        labels: typeLabels,
+        datasets: [{
+            data: typeValues
+        }]
+    }
+});
+
+// 🎯 Attacker profiles
+const attackerLabels = {{ attacker_counts.keys() | list }};
+const attackerValues = {{ attacker_counts.values() | list }};
+
+new Chart(document.getElementById("attackerChart"), {
+    type: "doughnut",
+    data: {
+        labels: attackerLabels,
+        datasets: [{
+            data: attackerValues
+        }]
+    }
+});
+</script>
+
+</body>
+</html>

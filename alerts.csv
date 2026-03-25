@@ -1,0 +1,187 @@
+
+john,192.168.1.1,5,2026-03-18 12:02:00,,,
+john,192.168.1.1,5,2026-03-18 12:02:00,Unknown,Unknown,Unknown
+ANOMALY,192.168.1.1,3,2026-03-18 12:01:00,,,
+ANOMALY,192.168.1.1,4,2026-03-18 12:01:30,,,
+ANOMALY,192.168.1.1,5,2026-03-18 12:02:00,Unknown,Unknown,Unknown
+jane,192.168.1.238,2026-03-20 13:15:04,INFO,system_generated,0,['jane'],,,
+admin,192.168.1.75,2026-03-20 13:15:09,INFO,system_generated,0,['admin'],,,
+alice,192.168.1.163,2026-03-20 13:15:13,INFO,system_generated,0,['alice'],,,
+bob,192.168.1.46,2026-03-20 13:15:17,INFO,system_generated,0,['bob'],,,
+charlie,192.168.1.134,2026-03-20 13:15:20,INFO,system_generated,0,['charlie'],,,
+david,192.168.1.84,2026-03-20 13:15:24,INFO,system_generated,0,['david'],,,
+MULTI_ACCOUNT_ATTACK,jane,203.0.113.5,"['jane', 'david', 'admin']",4,3,2026-03-20 16:26:16,botnet,MEDIUM,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,alice,102.89.33.4,"['charlie', 'alice', 'bob']",2,3,2026-03-20 16:29:58,botnet,MEDIUM,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,alice,203.0.113.5,"['jane', 'david', 'alice', 'admin']",1,4,2026-03-20 16:33:41,botnet,MEDIUM,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,john,102.89.33.4,"['david', 'john', 'alice', 'bob', 'charlie']",2,5,2026-03-20 16:37:29,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,david,8.8.8.8,"['john', 'david', 'alice']",2,3,2026-03-20 16:39:23,external,MEDIUM,United States,Ashburn,Google LLC
+MULTI_ACCOUNT_ATTACK,jane,203.0.113.5,"['jane', 'david', 'alice', 'admin']",1,4,2026-03-20 16:40:44,botnet,MEDIUM,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,david,102.89.33.4,"['david', 'john', 'alice', 'bob', 'charlie']",2,5,2026-03-20 16:42:53,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,charlie,192.168.1.131,1,2026-03-20 16:45:31,high,['charlie'],,,
+MULTI_ACCOUNT_ATTACK,david,203.0.113.5,"['david', 'jane', 'alice', 'bob', 'admin']",3,5,2026-03-20 16:46:23,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,bob,192.168.1.144,1,2026-03-20 16:48:18,high,['bob'],,,
+MULTI_ACCOUNT_ATTACK,bob,8.8.8.8,"['john', 'david', 'alice', 'bob']",1,4,2026-03-20 16:50:36,external,MEDIUM,United States,Ashburn,Google LLC
+ML_ANOMALY,david,192.168.1.47,1,2026-03-20 16:51:27,high,['david'],,,
+MULTI_ACCOUNT_ATTACK,david,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 16:51:32,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,jane,203.0.113.5,"['david', 'jane', 'alice', 'bob', 'admin']",1,5,2026-03-20 16:51:51,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,admin,192.168.1.90,1,2026-03-20 16:52:16,high,['admin'],,,
+ML_ANOMALY,jane,192.168.1.125,1,2026-03-20 16:54:16,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,john,8.8.8.8,"['john', 'david', 'alice', 'bob']",1,4,2026-03-20 16:57:23,external,MEDIUM,United States,Ashburn,Google LLC
+ML_ANOMALY,jane,192.168.1.228,1,2026-03-20 16:58:12,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,admin,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",2,7,2026-03-20 17:00:14,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,charlie,203.0.113.5,"['david', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,6,2026-03-20 17:02:06,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,admin,192.168.1.98,1,2026-03-20 17:05:26,high,['admin'],,,
+MULTI_ACCOUNT_ATTACK,john,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",2,7,2026-03-20 17:06:32,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,charlie,203.0.113.5,4,2026-03-20 17:06:48,high,['charlie'],United States,New York,TEST-NET-3
+ML_ANOMALY,alice,192.168.1.97,1,2026-03-20 17:09:33,high,['alice'],,,
+MULTI_ACCOUNT_ATTACK,bob,41.190.2.1,"['charlie', 'alice', 'bob']",1,3,2026-03-20 17:10:19,external,MEDIUM,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+MULTI_ACCOUNT_ATTACK,jane,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob']",1,5,2026-03-20 17:12:34,external,HIGH,United States,Ashburn,Google LLC
+ML_ANOMALY,admin,192.168.1.38,1,2026-03-20 17:16:32,high,['admin'],,,
+ML_ANOMALY,charlie,192.168.1.201,1,2026-03-20 17:17:49,high,['charlie'],,,
+ML_ANOMALY,bob,192.168.1.228,1,2026-03-20 17:18:09,high,['bob'],,,
+MULTI_ACCOUNT_ATTACK,admin,41.190.2.1,"['charlie', 'alice', 'bob', 'admin']",1,4,2026-03-20 17:18:26,external,MEDIUM,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,charlie,192.168.1.168,1,2026-03-20 17:18:57,high,['charlie'],,,
+MULTI_ACCOUNT_ATTACK,alice,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 17:19:55,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,jane,203.0.113.5,"['david', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,6,2026-03-20 17:24:04,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,admin,192.168.1.189,1,2026-03-20 17:25:48,high,['admin'],,,
+ML_ANOMALY,john,192.168.1.216,1,2026-03-20 17:26:24,high,['john'],,,
+MULTI_ACCOUNT_ATTACK,charlie,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 18:17:12,external,HIGH,United States,Ashburn,Google LLC
+MULTI_ACCOUNT_ATTACK,david,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 18:19:20,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,admin,192.168.1.133,1,2026-03-20 18:19:59,high,['admin'],,,
+MULTI_ACCOUNT_ATTACK,admin,203.0.113.5,"['david', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,6,2026-03-20 18:20:56,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,charlie,192.168.1.78,1,2026-03-20 18:21:27,high,['charlie'],,,
+MULTI_ACCOUNT_ATTACK,jane,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 18:22:18,external,HIGH,United States,Ashburn,Google LLC
+ML_ANOMALY,charlie,192.168.1.41,1,2026-03-20 18:22:47,high,['charlie'],,,
+ML_ANOMALY,jane,192.168.1.152,1,2026-03-20 18:24:21,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,john,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",2,7,2026-03-20 18:26:12,botnet,HIGH,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,bob,41.190.2.1,"['charlie', 'alice', 'bob', 'admin']",1,4,2026-03-20 18:27:04,external,MEDIUM,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+MULTI_ACCOUNT_ATTACK,jane,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 18:34:12,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,david,192.168.1.217,1,2026-03-20 18:35:01,high,['david'],,,
+ML_ANOMALY,alice,192.168.1.245,1,2026-03-20 18:38:56,high,['alice'],,,
+ML_ANOMALY,bob,192.168.1.53,1,2026-03-20 18:40:08,high,['bob'],,,
+MULTI_ACCOUNT_ATTACK,bob,41.190.2.1,"['charlie', 'alice', 'bob', 'admin']",1,4,2026-03-20 18:40:21,external,MEDIUM,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,david,192.168.1.53,2,2026-03-20 18:41:08,high,['david'],,,
+ML_ANOMALY,jane,192.168.1.214,1,2026-03-20 18:41:45,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,charlie,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 18:42:14,external,HIGH,United States,Ashburn,Google LLC
+MULTI_ACCOUNT_ATTACK,jane,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 18:43:02,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,bob,192.168.1.239,1,2026-03-20 18:44:03,high,['bob'],,,
+ML_ANOMALY,alice,192.168.1.4,1,2026-03-20 18:45:02,high,['alice'],,,
+ML_ANOMALY,admin,192.168.1.87,1,2026-03-20 18:45:53,high,['admin'],,,
+ML_ANOMALY,jane,192.168.1.5,1,2026-03-20 18:47:58,high,['jane'],,,
+ML_ANOMALY,david,192.168.1.34,1,2026-03-20 18:48:24,high,['david'],,,
+MULTI_ACCOUNT_ATTACK,alice,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 18:48:50,botnet,HIGH,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,bob,41.190.2.1,"['charlie', 'alice', 'bob', 'admin']",1,4,2026-03-20 18:48:55,external,MEDIUM,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,admin,192.168.1.111,1,2026-03-20 18:49:27,high,['admin'],,,
+MULTI_ACCOUNT_ATTACK,david,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 18:50:23,external,HIGH,United States,Ashburn,Google LLC
+ML_ANOMALY,charlie,8.8.8.8,4,2026-03-20 18:53:24,high,['charlie'],United States,Ashburn,Google LLC
+MULTI_ACCOUNT_ATTACK,john,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 18:54:18,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,admin,192.168.1.247,1,2026-03-20 18:55:59,high,['admin'],,,
+ML_ANOMALY,admin,192.168.1.47,1,2026-03-20 18:57:39,high,['admin'],,,
+MULTI_ACCOUNT_ATTACK,bob,41.190.2.1,"['jane', 'alice', 'bob', 'admin', 'charlie']",1,5,2026-03-20 18:58:51,external,HIGH,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,jane,192.168.1.3,1,2026-03-20 18:59:57,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,john,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",2,7,2026-03-20 19:00:10,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,david,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 19:03:06,external,HIGH,United States,Ashburn,Google LLC
+MULTI_ACCOUNT_ATTACK,alice,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:04:50,botnet,HIGH,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,alice,41.190.2.1,"['jane', 'alice', 'bob', 'admin', 'charlie']",2,5,2026-03-20 19:06:51,external,HIGH,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+MULTI_ACCOUNT_ATTACK,alice,192.168.1.88,"['jane', 'charlie', 'alice']",1,3,2026-03-20 19:07:27,unknown,MEDIUM,,,
+MULTI_ACCOUNT_ATTACK,jane,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",2,7,2026-03-20 19:08:13,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,charlie,192.168.1.233,1,2026-03-20 19:11:36,high,['charlie'],,,
+MULTI_ACCOUNT_ATTACK,david,192.168.1.189,"['john', 'david', 'admin']",1,3,2026-03-20 19:13:17,unknown,MEDIUM,,,
+ML_ANOMALY,jane,192.168.1.155,1,2026-03-20 19:14:01,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,bob,41.190.2.1,"['jane', 'alice', 'bob', 'admin', 'charlie']",1,5,2026-03-20 19:15:38,external,HIGH,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+MULTI_ACCOUNT_ATTACK,david,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:16:12,botnet,HIGH,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,jane,192.168.1.197,"['john', 'david', 'jane']",1,3,2026-03-20 19:16:57,unknown,MEDIUM,,,
+MULTI_ACCOUNT_ATTACK,jane,192.168.1.201,"['jane', 'charlie', 'bob']",1,3,2026-03-20 19:17:31,unknown,MEDIUM,,,
+ML_ANOMALY,jane,192.168.1.45,1,2026-03-20 19:18:10,high,['jane'],,,
+ML_ANOMALY,jane,203.0.113.5,4,2026-03-20 19:20:35,high,['jane'],United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,admin,192.168.1.21,"['jane', 'david', 'admin']",1,3,2026-03-20 19:22:03,unknown,MEDIUM,,,
+ML_ANOMALY,bob,192.168.1.186,1,2026-03-20 19:22:40,high,['bob'],,,
+MULTI_ACCOUNT_ATTACK,david,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:23:26,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,bob,192.168.1.134,1,2026-03-20 19:24:40,high,['bob'],,,
+MULTI_ACCOUNT_ATTACK,charlie,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:26:05,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,david,192.168.1.125,1,2026-03-20 19:26:30,high,['david'],,,
+MULTI_ACCOUNT_ATTACK,jane,41.190.2.1,"['jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,6,2026-03-20 19:27:04,external,HIGH,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,jane,192.168.1.205,1,2026-03-20 19:27:35,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,alice,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 19:29:14,external,HIGH,United States,Ashburn,Google LLC
+ML_ANOMALY,jane,192.168.1.102,1,2026-03-20 19:29:35,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,alice,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:30:12,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,alice,192.168.1.233,"['john', 'charlie', 'alice']",1,3,2026-03-20 19:30:47,unknown,MEDIUM,,,
+ML_ANOMALY,admin,192.168.1.126,1,2026-03-20 19:31:52,high,['admin'],,,
+ML_ANOMALY,jane,192.168.1.93,1,2026-03-20 19:33:06,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,admin,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:34:53,botnet,HIGH,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,jane,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",2,7,2026-03-20 19:36:05,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,john,192.168.1.175,"['john', 'alice', 'bob']",1,3,2026-03-20 19:36:50,unknown,MEDIUM,,,
+ML_ANOMALY,john,192.168.1.250,1,2026-03-20 19:36:56,high,['john'],,,
+MULTI_ACCOUNT_ATTACK,bob,41.190.2.1,"['jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,6,2026-03-20 19:38:04,external,HIGH,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+MULTI_ACCOUNT_ATTACK,admin,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:40:32,botnet,HIGH,United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,charlie,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:43:01,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,john,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 19:43:31,external,HIGH,United States,Ashburn,Google LLC
+MULTI_ACCOUNT_ATTACK,david,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",2,7,2026-03-20 19:48:20,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,david,203.0.113.5,"['david', 'jane', 'john', 'alice', 'bob', 'admin', 'charlie']",1,7,2026-03-20 19:51:19,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,david,192.168.1.72,2,2026-03-20 19:52:23,high,['david'],,,
+MULTI_ACCOUNT_ATTACK,bob,102.89.33.4,"['david', 'john', 'jane', 'alice', 'bob', 'admin', 'charlie']",3,7,2026-03-20 19:53:21,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,alice,102.89.33.4,4,2026-03-20 19:54:36,high,['alice'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,john,192.168.1.114,1,2026-03-20 19:54:46,high,['john'],,,
+MULTI_ACCOUNT_ATTACK,bob,8.8.8.8,"['david', 'john', 'jane', 'alice', 'bob', 'charlie']",1,6,2026-03-20 19:54:53,external,HIGH,United States,Ashburn,Google LLC
+MULTI_ACCOUNT_ATTACK,bob,192.168.1.201,"['jane', 'charlie', 'bob']",2,3,2026-03-20 17:18:11,unknown,MEDIUM,,,
+MULTI_ACCOUNT_ATTACK,charlie,192.168.1.142,"['john', 'charlie', 'alice']",2,3,2026-03-20 17:18:21,unknown,MEDIUM,,,
+MULTI_ACCOUNT_ATTACK,bob,102.89.33.4,"['bob', 'alice', 'charlie']",2,3,2026-03-25 08:56:24,botnet,MEDIUM,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,john,41.190.2.1,"['bob', 'alice', 'john']",1,3,2026-03-25 09:05:03,external,MEDIUM,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+MULTI_ACCOUNT_ATTACK,charlie,102.89.33.4,"['bob', 'david', 'alice', 'charlie']",1,4,2026-03-25 09:06:27,botnet,MEDIUM,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,admin,192.168.1.173,1,2026-03-25 09:06:58,high,['admin'],,,
+ML_ANOMALY,david,192.168.1.11,1,2026-03-25 09:07:04,high,['david'],,,
+MULTI_ACCOUNT_ATTACK,bob,203.0.113.5,"['john', 'alice', 'bob']",2,3,2026-03-25 09:07:42,botnet,MEDIUM,United States,New York,TEST-NET-3
+ML_ANOMALY,bob,102.89.33.4,2,2026-03-25 09:08:41,high,['bob'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,jane,192.168.1.114,1,2026-03-25 09:09:29,high,['jane'],,,
+ML_ANOMALY,bob,192.168.1.127,1,2026-03-25 09:10:56,high,['bob'],,,
+ML_ANOMALY,charlie,102.89.33.4,3,2026-03-25 09:11:24,high,['charlie'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,charlie,192.168.1.102,1,2026-03-25 09:14:03,high,['charlie'],,,
+ML_ANOMALY,john,192.168.1.56,1,2026-03-25 09:14:44,high,['john'],,,
+ML_ANOMALY,jane,102.89.33.4,2,2026-03-25 09:14:49,high,['jane'],Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,john,41.190.2.1,"['bob', 'david', 'alice', 'john']",1,4,2026-03-25 09:15:23,external,MEDIUM,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,alice,192.168.1.137,1,2026-03-25 09:16:26,high,['alice'],,,
+ML_ANOMALY,bob,192.168.1.232,1,2026-03-25 09:16:43,high,['bob'],,,
+ML_ANOMALY,david,102.89.33.4,2,2026-03-25 09:17:31,high,['david'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,jane,192.168.1.207,1,2026-03-25 09:18:07,high,['jane'],,,
+ML_ANOMALY,david,192.168.1.193,1,2026-03-25 09:18:14,high,['david'],,,
+ML_ANOMALY,david,102.89.33.4,3,2026-03-25 09:18:38,high,['david'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,alice,102.89.33.4,4,2026-03-25 09:19:09,high,['alice'],Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,john,203.0.113.5,"['john', 'alice', 'bob']",1,3,2026-03-25 09:19:40,botnet,MEDIUM,United States,New York,TEST-NET-3
+ML_ANOMALY,admin,102.89.33.4,4,2026-03-25 09:20:51,high,['admin'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,jane,192.168.1.217,1,2026-03-25 09:21:05,high,['jane'],,,
+ML_ANOMALY,charlie,192.168.1.228,1,2026-03-25 09:21:38,high,['charlie'],,,
+ML_ANOMALY,alice,192.168.1.195,1,2026-03-25 09:22:32,high,['alice'],,,
+ML_ANOMALY,david,102.89.33.4,4,2026-03-25 09:22:54,high,['david'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,bob,192.168.1.211,1,2026-03-25 09:24:35,high,['bob'],,,
+MULTI_ACCOUNT_ATTACK,david,203.0.113.5,"['john', 'david', 'alice', 'bob']",2,4,2026-03-25 09:25:04,botnet,MEDIUM,United States,New York,TEST-NET-3
+ML_ANOMALY,admin,102.89.33.4,3,2026-03-25 09:25:48,high,['admin'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,david,192.168.1.111,1,2026-03-25 09:26:32,high,['david'],,,
+MULTI_ACCOUNT_ATTACK,john,8.8.8.8,"['john', 'alice', 'charlie']",1,3,2026-03-25 09:27:28,external,MEDIUM,United States,Ashburn,Google LLC
+ML_ANOMALY,alice,203.0.113.5,3,2026-03-25 09:27:47,high,['alice'],United States,New York,TEST-NET-3
+ML_ANOMALY,john,192.168.1.74,1,2026-03-25 09:29:12,high,['john'],,,
+ML_ANOMALY,jane,192.168.1.156,1,2026-03-25 09:29:22,high,['jane'],,,
+ML_ANOMALY,david,203.0.113.5,3,2026-03-25 09:29:55,high,['david'],United States,New York,TEST-NET-3
+MULTI_ACCOUNT_ATTACK,alice,102.89.33.4,"['david', 'alice', 'bob', 'charlie', 'admin', 'jane']",1,6,2026-03-25 09:30:55,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,charlie,203.0.113.5,3,2026-03-25 09:31:46,high,['charlie'],United States,New York,TEST-NET-3
+ML_ANOMALY,admin,192.168.1.173,1,2026-03-25 09:32:07,high,['admin'],,,
+MULTI_ACCOUNT_ATTACK,david,41.190.2.1,"['bob', 'david', 'alice', 'john']",1,4,2026-03-25 09:32:59,external,MEDIUM,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,jane,203.0.113.5,3,2026-03-25 09:34:14,high,['jane'],United States,New York,TEST-NET-3
+ML_ANOMALY,jane,102.89.33.4,2,2026-03-25 09:34:51,high,['jane'],Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,alice,8.8.8.8,"['john', 'alice', 'charlie']",1,3,2026-03-25 09:37:40,external,MEDIUM,United States,Ashburn,Google LLC
+ML_ANOMALY,david,192.168.1.164,1,2026-03-25 09:37:51,high,['david'],,,
+MULTI_ACCOUNT_ATTACK,david,192.168.1.207,"['alice', 'david', 'jane']",1,3,2026-03-25 09:37:58,unknown,MEDIUM,,,
+ML_ANOMALY,admin,102.89.33.4,2,2026-03-25 09:38:07,high,['admin'],Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,admin,203.0.113.5,"['john', 'david', 'alice', 'bob', 'charlie', 'admin', 'jane']",2,7,2026-03-25 09:38:32,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,alice,102.89.33.4,3,2026-03-25 09:38:45,high,['alice'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,bob,8.8.8.8,3,2026-03-25 09:40:01,high,['bob'],United States,Ashburn,Google LLC
+ML_ANOMALY,john,192.168.1.115,1,2026-03-25 09:40:54,high,['john'],,,
+ML_ANOMALY,john,102.89.33.4,3,2026-03-25 09:41:15,high,['john'],Nigeria,Lagos,MTN NIGERIA Communication limited
+ML_ANOMALY,david,192.168.1.29,1,2026-03-25 09:42:10,high,['david'],,,
+ML_ANOMALY,alice,8.8.8.8,3,2026-03-25 09:42:45,high,['alice'],United States,Ashburn,Google LLC
+ML_ANOMALY,john,192.168.1.171,1,2026-03-25 09:44:37,high,['john'],,,
+MULTI_ACCOUNT_ATTACK,alice,41.190.2.1,"['john', 'david', 'alice', 'bob', 'admin']",1,5,2026-03-25 09:45:29,external,HIGH,Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,alice,41.190.2.1,3,2026-03-25 09:47:22,high,['alice'],Nigeria,Kaduna,Emerging Markets Telecommunication Services (EMTS) Limited
+ML_ANOMALY,jane,192.168.1.218,1,2026-03-25 09:48:48,high,['jane'],,,
+MULTI_ACCOUNT_ATTACK,david,102.89.33.4,"['john', 'david', 'alice', 'bob', 'charlie', 'admin', 'jane']",1,7,2026-03-25 09:49:12,botnet,HIGH,Nigeria,Lagos,MTN NIGERIA Communication limited
+MULTI_ACCOUNT_ATTACK,bob,203.0.113.5,"['john', 'david', 'alice', 'bob', 'charlie', 'admin', 'jane']",1,7,2026-03-25 09:49:34,botnet,HIGH,United States,New York,TEST-NET-3
+ML_ANOMALY,jane,192.168.1.99,1,2026-03-25 09:58:37,high,['jane'],,,
