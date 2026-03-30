@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analytics</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f6f9;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1e293b;
+            color: white;
+            padding: 15px 25px;
+        }
+
+        header h1 { margin: 0; }
+
+        .backButton {
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 6px;
+            color: white;
+            background: #64748b;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        canvas {
+            width: 100% !important;
+            height: 300px !important;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>📊 Security Analytics</h1>
+    <a href="/" class="backButton">← Back to Dashboard</a>
+</header>
+
+<div class="container">
+    <div class="grid">
+
+        <div class="card">
+            <h3>Attacks per IP</h3>
+            <canvas id="ipChart"></canvas>
+        </div>
+
+        <div class="card">
+            <h3>Attack Types</h3>
+            <canvas id="typeChart"></canvas>
+        </div>
+
+        <div class="card">
+            <h3>Attacker Profiles</h3>
+            <canvas id="attackerChart"></canvas>
+        </div>
+
+    </div>
+</div>
+
+<script>
+// ✅ FIX: Use tojson to avoid JS errors
+const ipLabels = {{ ip_counts.keys() | list | tojson }};
+const ipValues = {{ ip_counts.values() | list | tojson }};
+
+const typeLabels = {{ type_counts.keys() | list | tojson }};
+const typeValues = {{ type_counts.values() | list | tojson }};
+
+const attackerLabels = {{ attacker_counts.keys() | list | tojson }};
+const attackerValues = {{ attacker_counts.values() | list | tojson }};
+
+// Charts
+new Chart(document.getElementById("ipChart"), {
+    type: "bar",
+    data: {
+        labels: ipLabels,
+        datasets: [{ label: "Attacks per IP", data: ipValues }]
+    }
+});
+
+new Chart(document.getElementById("typeChart"), {
+    type: "pie",
+    data: {
+        labels: typeLabels,
+        datasets: [{ data: typeValues }]
+    }
+});
+
+new Chart(document.getElementById("attackerChart"), {
+    type: "doughnut",
+    data: {
+        labels: attackerLabels,
+        datasets: [{ data: attackerValues }]
+    }
+});
+</script>
+
+</body>
+</html>

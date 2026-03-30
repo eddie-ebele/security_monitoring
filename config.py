@@ -1,7 +1,7 @@
 # Configuration settings
 
-FAILED_THRESHOLD = 5          # Number of failed attempts before flagging
-TIME_WINDOW = 300             # Time window in seconds (5 minutes)
+FAILED_THRESHOLD = 3          # Number of failed attempts before flagging
+TIME_WINDOW = 30             # Time window in seconds (5 minutes)
 
 ALERT_EMAIL = "admin@example.com"
 

@@ -1,0 +1,7 @@
+[
+    {
+        "type": "ML_ANOMALY",
+        "username": "john",
+        "ip": "192.168.1.97",
+        "attempts": 1,
+        "last_attempt": 

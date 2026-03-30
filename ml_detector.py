@@ -82,13 +82,13 @@ class MLAnomalyDetector:
 
         if prediction[0] == -1:
          return {
-        "type": "ML_ANOMALY",
-        "username": log.get("username") or "unknown",  # ✅ ensure username
-        "ip": ip,
-        "attempts": len(self.ip_activity[ip]),
-        "last_attempt": timestamp,
-        "confidence": "high",
-        "users_targeted": [log.get("username") or "unknown"]
+             "type": "ML_ANOMALY",
+             "username": log.get("username") or "unknown",  # ✅ ensure username
+             "ip": ip,
+             "attempts": len(self.ip_activity[ip]),
+             "last_attempt": timestamp,
+             "confidence": "high",
+             "users_targeted": [log.get("username") or "unknown"]
     }
 
         return None
